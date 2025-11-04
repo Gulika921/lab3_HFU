@@ -1,11 +1,3 @@
-/*  Programm zur Berechnung des GCD (Greatest Common Divisor) von zwei ganzen Zahlen mit Hilfe des euklidischen Algorithmus
-    Dieses Programm nimmt zwei ganze Zahlen als Eingabe und berechnet ihren GCD mit Hilfe des euklidischen Algorithmus.
-    Der GCD ist die größte positive ganze Zahl, die beide Zahlen teilt, ohne einen Rest zu hinterlassen.
-    Das Programm verwendet eine while-Schleife, um den euklidischen Algorithmus wiederholt anzuwenden, bis die zweite Zahl Null wird.
-    Die erste Zahl zu diesem Zeitpunkt ist die GCD.
-    Das Programm ist in C geschrieben und enthält die notwendigen Header-Dateien für Ein- und Ausgabeoperationen. 
-*/
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <ctype.h>
